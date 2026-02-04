@@ -1,0 +1,116 @@
+.options {
+  display: flex;
+  gap: 8%;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+.dashboard-container{
+  /* background-image: url("../images/Background.jpeg"); */
+  background-color: rgb(2, 28, 47);
+  background-size: 80%;
+  height: 100vh;
+}
+.dashboard-container h2 {
+  color: rgb(236, 238, 229);
+  padding-top: 15px;
+  text-align: center;
+  text-transform: capitalize;
+ 
+}
+
+.dashboard-container h4 {
+  margin-top: 15px;
+  text-align: center;
+  text-transform: capitalize;
+  margin-bottom: 25px;
+
+  color: rgb(47, 36, 22);
+}
+
+.dashboard-container button{
+  margin-top: 50px;
+  margin-left: 90%;
+  border-radius: 2px;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.investment-options {
+  width: 100%;
+  height: 100%;
+  background-color: rgb(224, 226, 218);
+}
+
+.investment-options h4 {
+  background-color: rgb(106, 174, 151);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 30px;
+  /* margin-left: 30px; */
+  gap: 10px;
+}
+
+.investment-options h6 {
+  margin-left: 30px;
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: rgb(76, 54, 54);
+}
+
+
+.card {
+  width: 16rem;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.5);
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  overflow: hidden;
+  margin: 10px;
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 15px;
+}
+
+.card-body h5 {
+  font-weight: bold;
+  color: rgb(47, 36, 22);
+}
+
+.card-body p {
+  font-size: 0.9rem;
+  color: rgb(76, 54, 54);
+}
+
+.card-body a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 12px;
+  background-color: rgb(29, 131, 168);
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.card-body a:hover {
+  background-color: rgb(4, 16, 20);
+}
